@@ -1,16 +1,28 @@
 {
-  "name": "intro_express_js_daniel_rodriguez",
+  "name": "version",
   "version": "1.0.0",
-  "description": "",
+  "description": "Introduccion a express con la ficha 3407184 del tecnologo ADSO ",
+  "keywords": [],
+  "homepage": "https://github.com/santi20088/3_TRIMESTRE_JHONNY#readme",
+  "bugs": {
+    "url": "https://github.com/santi20088/3_TRIMESTRE_JHONNY/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/santi20088/3_TRIMESTRE_JHONNY.git"
+  },
+  "license": "ISC",
+  "author": "Daniel Santiago Rodriguez Cardozo",
+  "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon app.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
     "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
   }
 }
