@@ -1,0 +1,29 @@
+{
+  "name": "version",
+  "version": "1.0.0",
+  "description": "Introduccion a express con la ficha 3407184 del tecnologo ADSO ",
+  "keywords": [],
+  "homepage": "https://github.com/santi20088/3_TRIMESTRE_JHONNY#readme",
+  "bugs": {
+    "url": "https://github.com/santi20088/3_TRIMESTRE_JHONNY/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/santi20088/3_TRIMESTRE_JHONNY.git"
+  },
+  "license": "ISC",
+  "author": "Daniel Santiago Rodriguez Cardozo",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "body-parser": "^2.3.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
